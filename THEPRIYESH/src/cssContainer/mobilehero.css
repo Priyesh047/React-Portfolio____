@@ -1,0 +1,86 @@
+.mobile-hero {
+
+  display: flex;
+  align-items: center;
+  width: 77%;
+  /* background: #000000; */
+  padding: 20px;
+  border: 1px solid var(--crimson);
+  border-radius: 0.4rem;
+  height: fit-content;
+  margin: 1.2rem 0 1.2rem 0;
+
+}
+
+ 
+.chat-slide {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+
+
+}
+
+.avatar {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  margin-right: 20px;
+  object-fit: cover;
+  object-position: center;
+  box-shadow: 0 0 16px rgb(192, 171, 171);
+}
+
+.chat-bubble {
+  font-size: 1.2rem;
+  font-weight: 600;
+  background: white;
+  padding: 0.6rem 1.4rem;
+  border-radius: 1.2rem;
+  box-shadow: 0 0 20px crimson;
+  text-align: center;
+
+
+}
+
+@media (max-width: 631px) {
+.mobile-hero {
+    width: 95%;
+    
+}
+}
+
+@media (max-width: 514px) {
+.mobile-hero {
+    width: 99%;
+    max-width: 100%;
+    padding: 1rem 0.5rem;
+}
+}
+@media (max-width: 400px) {
+  .chat-bubble {
+    font-size: 0.7rem;
+    padding: 0.8rem 1rem;
+  }
+ 
+
+  .avatar {
+    width: 50px;
+    height: 50px;
+  }
+
+  .social-icons a {
+    font-size: 1.3rem;
+  }
+ 
+}
+
+@media (max-width: 485px) {
+.mobile-hero {
+    width: 100%;
+    padding: 1rem 0.5rem;
+}
+/* .chat-bubble {
+  font-size: 1rem;
+} */
+}

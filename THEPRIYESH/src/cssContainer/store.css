@@ -1,0 +1,52 @@
+*{
+  margin: 0; 
+ padding: 0; 
+ box-sizing: border-box; 
+}
+ html,body{
+ height: 100%; 
+ width: 100%; 
+}
+/* body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} */
+
+#store-main-div{
+    height: 100vh;
+   max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center
+    
+    
+}
+
+#store-main-div h1{
+    font-size: 9vw;
+     overflow: hidden;
+    color: linear-gradient(crimson,lightgreen);
+}
+ #store-main-div h1 span {
+    background: linear-gradient(to right, crimson, rgb(233, 134, 154)); /* Your gradient */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+    display: inline-block; /* <--- THIS IS ALSO CRUCIAL */
+}
+
+#store-main-div h2{
+     text-transform: capitalize;
+    font-size: 4vw;
+
+    background: linear-gradient(to right , rgb(113, 50, 147), #80046f); /* Your gradient */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shake 1s infinite;
+}
+@keyframes shake {
+    0%{ transform: translateX(0);}
+     50%{transform: translateX(-7px);}
+      100%{transform: translateX(0);}
+}

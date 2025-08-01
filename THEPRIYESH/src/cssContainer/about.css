@@ -1,0 +1,132 @@
+ 
+
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ html,
+ body {
+     height: 100%;
+     width: 100%;
+ }
+
+ .parent {
+     width: 100%;
+     margin: 0 2rem;
+ }
+
+ .about-flex {
+     max-width: 1250px;
+     margin: 0 auto;
+     padding: 0.3rem 0.2rem;
+     display: flex;
+     flex-direction: column;
+     row-gap: 1rem;
+
+
+
+ }
+
+ #about-heading {
+     margin: 1rem 1.3rem 0 0;
+     overflow: hidden;
+
+ }
+
+ #about-heading h1 {
+     width: fit-content;
+     padding: 0.3rem 2.66rem 0.3rem 0.7rem;
+     margin-bottom: 1rem;
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     border-radius: 0.1rem;
+     color: var(--text-light);
+     background-color: var(--crimson);
+
+ }
+
+ #about-heading p {
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     font-weight: 600;
+
+
+
+ }
+ #about-intro{
+    overflow: hidden;
+     
+   
+ }
+ #about-intro p {
+     width: 70%;
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     font-weight: 600;
+     line-height: 1.3rem;
+
+ }
+
+ #about-skill {
+     border: 1px solid var(--text-muted);
+     width: fit-content;
+     padding: 0.8rem 1.9rem;
+     border-radius: 0.2rem;
+     overflow: hidden;
+      
+     animation: shakeAbout 1s infinite 3s ;
+ }
+ @keyframes shakeAbout {
+    0%{transform: translateX(0);}
+    50%{transform: translateX(3px);}
+    100%{transform: translateX(0);}
+ }
+
+ #about-skill li {
+     list-style: none;
+     font-weight: 700;
+     line-height: 1.9rem;
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
+
+ #resume-download {
+     border: 1px solid var(--text-muted);
+     width: fit-content;
+     padding: 0.4rem 0.8rem;
+     border-radius: 0.2rem; 
+     transition: all 0.4s ease;
+     background-color: var(--crimson);
+
+ }
+
+ #resume-download a {
+     text-decoration: none;
+     font-weight: 700;
+     color: var(--lightblue);
+
+
+ }
+
+ #resume-download:active {
+     transform: scale(0.96);
+ }
+  #resume-download a:hover {
+     color: var(--text-light);
+ }
+
+ @media (max-width:423px) {
+  
+    #about-heading{
+        width: 90%;
+    }
+     #about-skill li{
+  font-size: 1rem;
+     }
+      #about-skill{
+        width: 95%;
+        margin: 0 2rem 0 0;
+      }
+     .about-flex {
+        width: 100%;
+        margin-right:1rem;
+     }
+ }

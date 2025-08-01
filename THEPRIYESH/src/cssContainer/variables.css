@@ -1,0 +1,45 @@
+ 
+:root {
+  /* ==== Background Colors ==== */
+  --bg-main: #1A1A1D; /* Main dark background */
+  --bg-section-light: #F5F5F5; /* For lighter sections */
+  --bg-section-dark: #212121; /* Darker section contrast */
+
+  /* ==== Text Colors ==== */
+  --text-main: #EAEAEA; /* Default text */
+  --text-light: #FFFFFF; /* For dark backgrounds */
+  --text-muted: #8a9397; /* For paragraph or less prominent text */
+--text-muted2:rgb(81, 86, 88);
+   
+  --crimson: #DC143C;
+  --lightcrimson: #F08090; /* custom lighter version of crimson */
+  --lightblue: #ADD8E6;
+  --cadetblue: #36bfc4;
+ 
+
+  /* ==== Heading Colors ==== */
+  --heading-main: #FFEB3B; /* Highlighted heading color (yellow) */
+  --subheading: #FF9800; /* Subheadings (orange) */
+
+  /* ==== Button & Link Colors ==== */
+  --btn-primary: #4CAF50; /* Primary button (green) */
+  --btn-hover: #2E7D32; /* Button hover effect */
+  --link-color: #FF9800; /* Default link */
+  --link-hover: #FF5722; /* Link hover (red-orange) */
+
+  /* ==== Border & Divider Colors ==== */
+  --border-main: #37474F; /* For cards/containers */
+  --border-subtle: #B0BEC5; /* Light separators or outlines */
+
+  /* ==== Input Focus Color ==== */
+  --input-focus: #FFEB3B; /* Highlight input on focus */
+
+  /* ==== Accent Colors (for icons, highlights, etc.) ==== */
+  --accent-blue: #03A9F4;
+  --accent-purple: #9C27B0;
+
+
+
+/* skill cart border */
+   --text-skillcart: #6e757829;
+}

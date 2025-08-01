@@ -1,0 +1,53 @@
+*{
+  margin: 0; 
+ padding: 0; 
+ box-sizing: border-box; 
+}
+ html,body{
+ height: 100%; 
+ width: 100%; 
+}
+#parent{
+    width: 100%;
+   
+}
+.social-icons{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+     margin-left: -4rem;
+    column-gap: 0.5rem;
+    border: 1.2px solid var(--text-skillcart);
+    width: fit-content;
+    padding: 0.4rem 0.9rem;
+   animation: shakeIcon 1s;
+}
+@keyframes shakeIcon {
+    0%{transform: translateX(0);}
+    25%{transform: translateX(5px);}
+    50%{transform: translateX(0);}
+    75%{transform: translateX(5px);}
+    100%{transform: translateX(0);}
+    
+
+}
+.social-icons a{
+text-decoration: none;
+color: var(--bg-section-dark);
+
+
+
+}
+ 
+.social-icons a i {
+    display: inline-block;
+    font-size: 2.2rem;
+    color: var(--bg-section-dark);
+
+    &:hover{
+        color: var(--text-muted2);
+    }
+    &:active{
+        transform: scale(0.967);
+    }
+}

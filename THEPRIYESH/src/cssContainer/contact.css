@@ -1,0 +1,43 @@
+*{
+  margin: 0; 
+ padding: 0; 
+ box-sizing: border-box; 
+}
+ html,body{
+ height: 100%; 
+ width: 100%; 
+}
+ 
+
+#parent{
+    width: 100%; 
+    padding: 0 2rem;  
+}
+
+#contact-container{
+    max-width: 1250px;
+    margin: 2rem auto;
+    display: flex;
+    flex-direction: column; 
+    row-gap: 0.6rem;
+    overflow: hidden;
+    
+}
+.social-call{
+    margin-left: -4em;
+}
+#contact-container h1{
+    width: fit-content;
+    padding: 0.3rem 3rem 0.3rem 1rem;
+    border-radius: 0.2rem;
+    color: var(--text-light);
+    background: linear-gradient(to top right,crimson,rgb(232, 216, 216));
+   font-size: 2vw;
+}
+
+#contact-container p{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 600;
+    font-size: 1.7vw;
+    width: 80%;
+}
